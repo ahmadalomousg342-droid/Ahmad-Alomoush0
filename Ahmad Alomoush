@@ -1,0 +1,12 @@
+export const metadata = {
+  title: "TabibAI — طبيبي AI",
+  description: "Multilingual AI medical reference platform",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="ar">
+      <body style={{ margin: 0 }}>{children}</body>
+    </html>
+  );
+}
